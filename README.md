@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi there 👋Hi 👋 My name is Yusuf Jibril Dawood
+Asp inpiring data analyst
+I am currently learning data analysis and visualization. I started with Excel and currently learning SQL
+
+🌍  I'm based in Kano State, Nigeria
+✉️  You can contact me at jyusuf182@gmail.com
+🤝  I'm open to collaborating on Data mining, Cleaning, analysis and visualization
 
 <!--
 **Dawood37/Dawood37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
